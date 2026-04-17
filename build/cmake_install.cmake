@@ -1,8 +1,8 @@
-# Install script for directory: D:/项目/SteamServerBrowser/SteamSeverBrowser
+# Install script for directory: D:/项目/SteamServerBrowser/SteamServerBrowser
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files/SteamSeverBrowser")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files/SteamServerBrowser")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -34,32 +34,32 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/Debug/SteamSeverBrowser.exe")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamServerBrowser/build/Debug/SteamServerBrowser.exe")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/Release/SteamSeverBrowser.exe")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamServerBrowser/build/Release/SteamServerBrowser.exe")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/MinSizeRel/SteamSeverBrowser.exe")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamServerBrowser/build/MinSizeRel/SteamServerBrowser.exe")
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
-    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/RelWithDebInfo/SteamSeverBrowser.exe")
+    file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/bin" TYPE EXECUTABLE FILES "D:/项目/SteamServerBrowser/SteamServerBrowser/build/RelWithDebInfo/SteamServerBrowser.exe")
   endif()
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   if(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Dd][Ee][Bb][Uu][Gg])$")
-    include("D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/SteamSeverBrowser.dir/install-cxx-module-bmi-Debug.cmake" OPTIONAL)
+    include("D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/SteamServerBrowser.dir/install-cxx-module-bmi-Debug.cmake" OPTIONAL)
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ee][Aa][Ss][Ee])$")
-    include("D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/SteamSeverBrowser.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
+    include("D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/SteamServerBrowser.dir/install-cxx-module-bmi-Release.cmake" OPTIONAL)
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Mm][Ii][Nn][Ss][Ii][Zz][Ee][Rr][Ee][Ll])$")
-    include("D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/SteamSeverBrowser.dir/install-cxx-module-bmi-MinSizeRel.cmake" OPTIONAL)
+    include("D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/SteamServerBrowser.dir/install-cxx-module-bmi-MinSizeRel.cmake" OPTIONAL)
   elseif(CMAKE_INSTALL_CONFIG_NAME MATCHES "^([Rr][Ee][Ll][Ww][Ii][Tt][Hh][Dd][Ee][Bb][Ii][Nn][Ff][Oo])$")
-    include("D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/SteamSeverBrowser.dir/install-cxx-module-bmi-RelWithDebInfo.cmake" OPTIONAL)
+    include("D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/SteamServerBrowser.dir/install-cxx-module-bmi-RelWithDebInfo.cmake" OPTIONAL)
   endif()
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/install_local_manifest.txt"
+  file(WRITE "D:/项目/SteamServerBrowser/SteamServerBrowser/build/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()
 if(CMAKE_INSTALL_COMPONENT)
@@ -75,6 +75,6 @@ else()
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "D:/项目/SteamServerBrowser/SteamSeverBrowser/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "D:/项目/SteamServerBrowser/SteamServerBrowser/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

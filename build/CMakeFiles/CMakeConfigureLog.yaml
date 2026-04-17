@@ -88,9 +88,9 @@ events:
       The output was:
       0
       閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
-      鐢熸垚鍚姩鏃堕棿涓?2026/4/17 10:51:17銆?
+      鐢熸垚鍚姩鏃堕棿涓?2026/4/17 16:20:15銆?
       
-      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
       PrepareForBuild:
         姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
         宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
@@ -106,13 +106,13 @@ events:
         CMakeCCompilerId.c
       Link:
         D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
-        CompilerIdC.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe
+        CompilerIdC.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe
       AppLocalFromInstalled:
-        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"
         'pwsh.exe' 涓嶆槸鍐呴儴鎴栧閮ㄥ懡浠わ紝涔熶笉鏄彲杩愯鐨勭▼搴?
         鎴栨壒澶勭悊鏂囦欢銆?
-        鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
-        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+        鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdC.tlog\\CompilerIdC.write.1u.tlog" "Debug\\vcpkg.applocal.log"
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
         :VCEnd
@@ -120,13 +120,13 @@ events:
       FinalizeBuildStatus:
         姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
         姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-      宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
       
       宸叉垚鍔熺敓鎴愩€?
           0 涓鍛?
           0 涓敊璇?
       
-      宸茬敤鏃堕棿 00:00:01.39
+      宸茬敤鏃堕棿 00:00:01.42
       
       
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
@@ -134,7 +134,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
       
       The C compiler identification is MSVC, found in:
-        D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/4.2.0-rc3/CompilerIdC/CompilerIdC.exe
+        D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/4.2.0-rc3/CompilerIdC/CompilerIdC.exe
       
   -
     kind: "find-v1"
@@ -192,7 +192,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -294,7 +294,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -401,9 +401,9 @@ events:
       - "D:/Programs/Microsoft VS Code/bin/lld-link.com"
       - "D:/Programs/Microsoft VS Code/bin/lld-link.exe"
       - "D:/Programs/Microsoft VS Code/bin/lld-link"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link.com"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link.exe"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link.com"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link.exe"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link"
       - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
       - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
       - "C:/Users/Administrator/.dotnet/tools/lld-link"
@@ -507,7 +507,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -607,7 +607,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -714,9 +714,9 @@ events:
       - "D:/Programs/Microsoft VS Code/bin/mt.com"
       - "D:/Programs/Microsoft VS Code/bin/mt.exe"
       - "D:/Programs/Microsoft VS Code/bin/mt"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/mt.com"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/mt.exe"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/mt"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/mt.com"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/mt.exe"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/mt"
       - "C:/Users/Administrator/.dotnet/tools/mt.com"
       - "C:/Users/Administrator/.dotnet/tools/mt.exe"
       - "C:/Users/Administrator/.dotnet/tools/mt"
@@ -820,7 +820,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -946,9 +946,9 @@ events:
       The output was:
       0
       閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
-      鐢熸垚鍚姩鏃堕棿涓?2026/4/17 10:51:19銆?
+      鐢熸垚鍚姩鏃堕棿涓?2026/4/17 16:20:17銆?
       
-      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
       PrepareForBuild:
         姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
         宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
@@ -964,13 +964,13 @@ events:
         CMakeCXXCompilerId.cpp
       Link:
         D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
-        CompilerIdCXX.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe
+        CompilerIdCXX.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe
       AppLocalFromInstalled:
-        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+        pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"
         'pwsh.exe' 涓嶆槸鍐呴儴鎴栧閮ㄥ懡浠わ紝涔熶笉鏄彲杩愯鐨勭▼搴?
         鎴栨壒澶勭悊鏂囦欢銆?
-        鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
-        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"
+        鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\bin" "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.write.1u.tlog" "Debug\\vcpkg.applocal.log"
       PostBuildEvent:
         for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
         :VCEnd
@@ -978,13 +978,13 @@ events:
       FinalizeBuildStatus:
         姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濄€?
         姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-      宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\4.2.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
       
       宸叉垚鍔熺敓鎴愩€?
           0 涓鍛?
           0 涓敊璇?
       
-      宸茬敤鏃堕棿 00:00:01.45
+      宸茬敤鏃堕棿 00:00:01.40
       
       
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
@@ -992,7 +992,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
       
       The CXX compiler identification is MSVC, found in:
-        D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/4.2.0-rc3/CompilerIdCXX/CompilerIdCXX.exe
+        D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/4.2.0-rc3/CompilerIdCXX/CompilerIdCXX.exe
       
   -
     kind: "find-v1"
@@ -1050,7 +1050,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -1157,9 +1157,9 @@ events:
       - "D:/Programs/Microsoft VS Code/bin/lld-link.com"
       - "D:/Programs/Microsoft VS Code/bin/lld-link.exe"
       - "D:/Programs/Microsoft VS Code/bin/lld-link"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link.com"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link.exe"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/lld-link"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link.com"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link.exe"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/lld-link"
       - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
       - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
       - "C:/Users/Administrator/.dotnet/tools/lld-link"
@@ -1265,7 +1265,7 @@ events:
       - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
       - "C:/Program Files/Bandizip/"
       - "D:/Programs/Microsoft VS Code/bin/"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/"
       - "C:/Users/Administrator/.dotnet/tools/"
       - "C:/Users/Administrator/AppData/Local/Programs/Antigravity/bin/"
       - "C:/Users/Administrator/AppData/Roaming/npm/"
@@ -1278,9 +1278,9 @@ events:
       - "C:/Program Files/CMake/bin/"
       - "C:/Program Files/CMake/sbin/"
       - "C:/Program Files/CMake/"
-      - "C:/Program Files/SteamSeverBrowser/bin/"
-      - "C:/Program Files/SteamSeverBrowser/sbin/"
-      - "C:/Program Files/SteamSeverBrowser/"
+      - "C:/Program Files/SteamServerBrowser/bin/"
+      - "C:/Program Files/SteamServerBrowser/sbin/"
+      - "C:/Program Files/SteamServerBrowser/"
     searched_directories:
       - "C:/Users/Administrator/.trae-cn/extensions/vadimcn.vscode-lldb-1.12.1/bin/rc.com"
       - "C:/Users/Administrator/.trae-cn/extensions/vadimcn.vscode-lldb-1.12.1/bin/rc.exe"
@@ -1381,9 +1381,9 @@ events:
       - "D:/Programs/Microsoft VS Code/bin/rc.com"
       - "D:/Programs/Microsoft VS Code/bin/rc.exe"
       - "D:/Programs/Microsoft VS Code/bin/rc"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/rc.com"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/rc.exe"
-      - "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/%JAVA_HOME%/bin/rc"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/rc.com"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/rc.exe"
+      - "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/%JAVA_HOME%/bin/rc"
       - "C:/Users/Administrator/.dotnet/tools/rc.com"
       - "C:/Users/Administrator/.dotnet/tools/rc.exe"
       - "C:/Users/Administrator/.dotnet/tools/rc"
@@ -1420,15 +1420,15 @@ events:
       - "C:/Program Files/CMake/rc.com"
       - "C:/Program Files/CMake/rc.exe"
       - "C:/Program Files/CMake/rc"
-      - "C:/Program Files/SteamSeverBrowser/bin/rc.com"
-      - "C:/Program Files/SteamSeverBrowser/bin/rc.exe"
-      - "C:/Program Files/SteamSeverBrowser/bin/rc"
-      - "C:/Program Files/SteamSeverBrowser/sbin/rc.com"
-      - "C:/Program Files/SteamSeverBrowser/sbin/rc.exe"
-      - "C:/Program Files/SteamSeverBrowser/sbin/rc"
-      - "C:/Program Files/SteamSeverBrowser/rc.com"
-      - "C:/Program Files/SteamSeverBrowser/rc.exe"
-      - "C:/Program Files/SteamSeverBrowser/rc"
+      - "C:/Program Files/SteamServerBrowser/bin/rc.com"
+      - "C:/Program Files/SteamServerBrowser/bin/rc.exe"
+      - "C:/Program Files/SteamServerBrowser/bin/rc"
+      - "C:/Program Files/SteamServerBrowser/sbin/rc.com"
+      - "C:/Program Files/SteamServerBrowser/sbin/rc.exe"
+      - "C:/Program Files/SteamServerBrowser/sbin/rc"
+      - "C:/Program Files/SteamServerBrowser/rc.com"
+      - "C:/Program Files/SteamServerBrowser/rc.exe"
+      - "C:/Program Files/SteamServerBrowser/rc"
     found: false
     search_context:
       ENV{PATH}:
@@ -1469,12 +1469,12 @@ events:
         - "C:\\Users\\Administrator\\.dotnet\\tools"
         - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity\\bin"
         - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files/SteamSeverBrowser"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/SteamServerBrowser"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
         - "C:/Program Files/CMake"
-        - "C:/Program Files/SteamSeverBrowser"
+        - "C:/Program Files/SteamServerBrowser"
   -
     kind: "try_compile-v1"
     backtrace:
@@ -1484,8 +1484,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-85pxad"
-      binary: "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-85pxad"
+      source: "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-axe7e5"
+      binary: "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-axe7e5"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -1494,48 +1494,48 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-85pxad'
+        Change Dir: 'D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-axe7e5'
         
-        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e193e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ee2aa.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
-        鐢熸垚鍚姩鏃堕棿涓?2026/4/17 10:51:20銆?
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/17 16:20:18銆?
         
-        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\cmTC_e193e.vcxproj鈥?榛樿鐩爣)銆?
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\cmTC_ee2aa.vcxproj鈥?榛樿鐩爣)銆?
         PrepareForBuild:
           宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
-          姝ｅ湪鍒涘缓鐩綍鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\鈥濄€?
-          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\鈥濄€?
         InitializeBuildStatus:
-          姝ｅ湪鍒涘缓鈥渃mTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
-          姝ｅ湪瀵光€渃mTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+          姝ｅ湪鍒涘缓鈥渃mTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Debug"
         ClCompile:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e193e.dir\\Debug\\\\" /Fd"cmTC_e193e.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ee2aa.dir\\Debug\\\\" /Fd"cmTC_ee2aa.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
           鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35217 鐗?
           鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
-          cl /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_e193e.dir\\Debug\\\\" /Fd"cmTC_e193e.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
+          cl /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_ee2aa.dir\\Debug\\\\" /Fd"cmTC_ee2aa.dir\\Debug\\vc143.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCCompilerABI.c"
           CMakeCCompilerABI.c
         Link:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\cmTC_e193e.exe" /INCREMENTAL /ILK:"cmTC_e193e.dir\\Debug\\cmTC_e193e.ilk" /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/椤圭洰/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-85pxad/Debug/cmTC_e193e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/椤圭洰/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-85pxad/Debug/cmTC_e193e.lib" /MACHINE:X64  /machine:x64 cmTC_e193e.dir\\Debug\\CMakeCCompilerABI.obj
-          cmTC_e193e.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\cmTC_e193e.exe
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\cmTC_ee2aa.exe" /INCREMENTAL /ILK:"cmTC_ee2aa.dir\\Debug\\cmTC_ee2aa.ilk" /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/椤圭洰/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-axe7e5/Debug/cmTC_ee2aa.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/椤圭洰/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-axe7e5/Debug/cmTC_ee2aa.lib" /MACHINE:X64  /machine:x64 cmTC_ee2aa.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_ee2aa.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\cmTC_ee2aa.exe
         AppLocalFromInstalled:
-          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\cmTC_e193e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\cmTC_e193e.write.1u.tlog" "cmTC_e193e.dir\\Debug\\vcpkg.applocal.log"
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\cmTC_ee2aa.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\cmTC_ee2aa.write.1u.tlog" "cmTC_ee2aa.dir\\Debug\\vcpkg.applocal.log"
           'pwsh.exe' 涓嶆槸鍐呴儴鎴栧閮ㄥ懡浠わ紝涔熶笉鏄彲杩愯鐨勭▼搴?
           鎴栨壒澶勭悊鏂囦欢銆?
-          鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\cmTC_e193e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\cmTC_e193e.write.1u.tlog" "cmTC_e193e.dir\\Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
-          "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\Debug\\cmTC_e193e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\cmTC_e193e.write.1u.tlog" "cmTC_e193e.dir\\Debug\\vcpkg.applocal.log"
+          鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\cmTC_ee2aa.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\cmTC_ee2aa.write.1u.tlog" "cmTC_ee2aa.dir\\Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
+          "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\Debug\\cmTC_ee2aa.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\cmTC_ee2aa.write.1u.tlog" "cmTC_ee2aa.dir\\Debug\\vcpkg.applocal.log"
         FinalizeBuildStatus:
-          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\unsuccessfulbuild鈥濄€?
-          姝ｅ湪瀵光€渃mTC_e193e.dir\\Debug\\cmTC_e193e.tlog\\cmTC_e193e.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-        宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-85pxad\\cmTC_e193e.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_ee2aa.dir\\Debug\\cmTC_ee2aa.tlog\\cmTC_ee2aa.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-axe7e5\\cmTC_ee2aa.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
         
         宸叉垚鍔熺敓鎴愩€?
             0 涓鍛?
             0 涓敊璇?
         
-        宸茬敤鏃堕棿 00:00:01.55
+        宸茬敤鏃堕棿 00:00:01.57
         
       exitCode: 0
   -
@@ -1575,8 +1575,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-rdh7jn"
-      binary: "D:/\u9879\u76ee/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-rdh7jn"
+      source: "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-g8vqld"
+      binary: "D:/\u9879\u76ee/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-g8vqld"
     cmakeVariables:
       CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
       CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -1586,48 +1586,48 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-rdh7jn'
+        Change Dir: 'D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-g8vqld'
         
-        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_9520f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        Run Build Command(s): "D:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_87b8e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
         閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
-        鐢熸垚鍚姩鏃堕棿涓?2026/4/17 10:51:23銆?
+        鐢熸垚鍚姩鏃堕棿涓?2026/4/17 16:20:21銆?
         
-        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\cmTC_9520f.vcxproj鈥?榛樿鐩爣)銆?
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\cmTC_87b8e.vcxproj鈥?榛樿鐩爣)銆?
         PrepareForBuild:
           宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
-          姝ｅ湪鍒涘缓鐩綍鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\鈥濄€?
-          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\鈥濄€?
         InitializeBuildStatus:
-          姝ｅ湪鍒涘缓鈥渃mTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
-          姝ｅ湪瀵光€渃mTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+          姝ｅ湪鍒涘缓鈥渃mTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
         VcpkgTripletSelection:
           Using triplet "x64-windows" from "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\"
           Using normalized configuration "Debug"
         ClCompile:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_9520f.dir\\Debug\\\\" /Fd"cmTC_9520f.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_87b8e.dir\\Debug\\\\" /Fd"cmTC_87b8e.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
           鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35217 鐗?
           鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
-          cl /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_9520f.dir\\Debug\\\\" /Fd"cmTC_9520f.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          cl /c /I"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\include" /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /Fo"cmTC_87b8e.dir\\Debug\\\\" /Fd"cmTC_87b8e.dir\\Debug\\vc143.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
           CMakeCXXCompilerABI.cpp
         Link:
-          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\cmTC_9520f.exe" /INCREMENTAL /ILK:"cmTC_9520f.dir\\Debug\\cmTC_9520f.ilk" /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/椤圭洰/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-rdh7jn/Debug/cmTC_9520f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/椤圭洰/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/CMakeScratch/TryCompile-rdh7jn/Debug/cmTC_9520f.lib" /MACHINE:X64  /machine:x64 cmTC_9520f.dir\\Debug\\CMakeCXXCompilerABI.obj
-          cmTC_9520f.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\cmTC_9520f.exe
+          D:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\cmTC_87b8e.exe" /INCREMENTAL /ILK:"cmTC_87b8e.dir\\Debug\\cmTC_87b8e.ilk" /NOLOGO /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib" /LIBPATH:"C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\manual-link" kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\lib\\*.lib" /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/椤圭洰/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-g8vqld/Debug/cmTC_87b8e.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/椤圭洰/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/CMakeScratch/TryCompile-g8vqld/Debug/cmTC_87b8e.lib" /MACHINE:X64  /machine:x64 cmTC_87b8e.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_87b8e.vcxproj -> D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\cmTC_87b8e.exe
         AppLocalFromInstalled:
-          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\cmTC_9520f.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\cmTC_9520f.write.1u.tlog" "cmTC_9520f.dir\\Debug\\vcpkg.applocal.log"
+          pwsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\cmTC_87b8e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\cmTC_87b8e.write.1u.tlog" "cmTC_87b8e.dir\\Debug\\vcpkg.applocal.log"
           'pwsh.exe' 涓嶆槸鍐呴儴鎴栧閮ㄥ懡浠わ紝涔熶笉鏄彲杩愯鐨勭▼搴?
           鎴栨壒澶勭悊鏂囦欢銆?
-          鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\cmTC_9520f.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\cmTC_9520f.write.1u.tlog" "cmTC_9520f.dir\\Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
-          "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\Debug\\cmTC_9520f.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\cmTC_9520f.write.1u.tlog" "cmTC_9520f.dir\\Debug\\vcpkg.applocal.log"
+          鍛戒护鈥減wsh.exe -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\cmTC_87b8e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\cmTC_87b8e.write.1u.tlog" "cmTC_87b8e.dir\\Debug\\vcpkg.applocal.log"鈥濆凡閫€鍑猴紝浠ｇ爜涓?9009銆?
+          "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -ExecutionPolicy Bypass -noprofile -File "C:\\Users\\Administrator\\vcpkg\\scripts\\buildsystems\\msbuild\\applocal.ps1" "D:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\Debug\\cmTC_87b8e.exe" "C:\\Users\\Administrator\\vcpkg\\installed\\x64-windows\\debug\\bin" "cmTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\cmTC_87b8e.write.1u.tlog" "cmTC_87b8e.dir\\Debug\\vcpkg.applocal.log"
         FinalizeBuildStatus:
-          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\unsuccessfulbuild鈥濄€?
-          姝ｅ湪瀵光€渃mTC_9520f.dir\\Debug\\cmTC_9520f.tlog\\cmTC_9520f.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
-        宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamSeverBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-rdh7jn\\cmTC_9520f.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_87b8e.dir\\Debug\\cmTC_87b8e.tlog\\cmTC_87b8e.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\椤圭洰\\SteamServerBrowser\\SteamServerBrowser\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g8vqld\\cmTC_87b8e.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
         
         宸叉垚鍔熺敓鎴愩€?
             0 涓鍛?
             0 涓敊璇?
         
-        宸茬敤鏃堕棿 00:00:01.50
+        宸茬敤鏃堕棿 00:00:01.56
         
       exitCode: 0
   -

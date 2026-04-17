@@ -1,4 +1,4 @@
-D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/SteamSeverBrowser.dir
-D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/INSTALL.dir
-D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/ALL_BUILD.dir
-D:/项目/SteamServerBrowser/SteamSeverBrowser/build/CMakeFiles/ZERO_CHECK.dir
+D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/SteamServerBrowser.dir
+D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/INSTALL.dir
+D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/ALL_BUILD.dir
+D:/项目/SteamServerBrowser/SteamServerBrowser/build/CMakeFiles/ZERO_CHECK.dir

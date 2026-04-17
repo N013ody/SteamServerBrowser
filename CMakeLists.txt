@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.10)
-project(SteamSeverBrowser)
+project(SteamServerBrowser)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -35,10 +35,10 @@ set(HEADERS
     include/utils/Logger.h
 )
 
-add_executable(SteamSeverBrowser ${SOURCES} ${HEADERS})
+add_executable(SteamServerBrowser ${SOURCES} ${HEADERS})
 
 # 链接库
-target_link_libraries(SteamSeverBrowser Winhttp)
+target_link_libraries(SteamServerBrowser Winhttp)
 
 # 安装配置
-install(TARGETS SteamSeverBrowser DESTINATION bin)
+install(TARGETS SteamServerBrowser DESTINATION bin)
