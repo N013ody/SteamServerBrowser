@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\core\ServerManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\core\FirewallController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\core\NetworkTester.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\core\ConfigManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\api\SteamAPI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\utils\JSONParser.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\utils\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\core\ServerManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\core\FirewallController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\core\NetworkTester.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\core\ConfigManager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\api\SteamAPI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\utils\JSONParser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\include\utils\Logger.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\项目\SteamServerBrowser\SteamSeverBrowser\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{C7AB0E61-C1D1-3C75-9D91-A4375E3ABC85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7498958C-690F-3043-A6B3-CB725B04F154}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
